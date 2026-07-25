@@ -55,13 +55,9 @@
 
 ## Скриншоты
 
-*(вставить сюда изображения из папки `screenshots/`, например:)*
-
-`![Воронка и когорты](screenshots/funnel_and_cohorts.png)`
-
-`![Retention и WoW](screenshots/retention_wow.png)`
-
-`![Платформы и страны](screenshots/platform_country_breakdown.png)`
+<img width="1220" height="665" alt="retention_wow" src="https://github.com/user-attachments/assets/dfe5819f-0310-41b5-a885-a5fd2b2494cb" />
+<img width="1217" height="666" alt="platform_country_breakdown" src="https://github.com/user-attachments/assets/58413750-36ab-481a-b9df-015a9fa2d9af" />
+<img width="1225" height="666" alt="funnel_and_cohorts" src="https://github.com/user-attachments/assets/1ab540df-e80d-4b16-8c14-649fed31b27d" />
 
 ---
 
